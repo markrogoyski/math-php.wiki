@@ -96,7 +96,7 @@ All methods will be documented with PHPDocBlock. Each method must include the me
 public function sum(int $x, int $y)
 ```
 
-Learn more about [https://phpdoc.org/docs/latest/getting-started/your-first-set-of-documentation.html](PHPDocBlock)
+Learn more about [PHPDocBlock](https://phpdoc.org/docs/latest/getting-started/your-first-set-of-documentation.html)
 
 # General Documentation
 
