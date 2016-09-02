@@ -11,7 +11,7 @@ There are two exceptions to PSR-2 coding style:
  * Camel case method names is followed, but with the exception for mathematical function names that use Greek letters, such as γ and Γ. However, these are only acceptable for internal usage as they reduce visual complexity of large formulas. They are not acceptable for public API methods.
  * Line length limit of 80 characters is not enforced. We live in an age with HD wide screen monitors. It is OK to go beyond 80 characters, but keep it reasonable.
 
-Here is the [coding standard](https://github.com/markrogoyski/math-php/blob/master/coding_standard.xml) [](coding standard configuration).
+Here is the [coding standard configuration](https://github.com/markrogoyski/math-php/blob/master/coding_standard.xml) for PHPCS.
 
 # Style Guide
 
