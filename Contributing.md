@@ -10,3 +10,6 @@ All Math PHP code is tested with PHPUnit. The goal is 100% test coverage. For co
 
 Learn more about [PHPUnit](http://www.phpunit.de/).
 
+# Coding Standards
+
+All code must follow the Math PHP [coding standards](https://github.com/markrogoyski/math-php/wiki/Coding-Standards).
