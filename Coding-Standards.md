@@ -75,7 +75,26 @@ $sum = $x + $x2;
 
 # PHPDocBlock Method Documentation
 
-All methods will be documented with PHPDocBlock.
+All methods will be documented with PHPDocBlock. Each method must include the method name, a brief description of the method, a formula or equation if appropriate, explanation of the formula, equation, or method used, and document any parameters, return value, and exceptions. If applicable, provide citations if referenced.
+
+```php
+/**
+ * Method name
+ *
+ * Description of the method.
+ * (link to citation)
+ *
+ * (Equation)
+ * x = y
+ *
+ * @param int $x Description of parameter
+ * @param int $y Description of parameter
+ *
+ * @return int
+ * @throws Exception if x > b
+ */
+public function sum(int $x, int $y)
+```
 
 Learn more about [https://phpdoc.org/docs/latest/getting-started/your-first-set-of-documentation.html](PHPDocBlock)
 
