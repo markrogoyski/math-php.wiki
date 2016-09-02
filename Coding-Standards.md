@@ -1,0 +1,86 @@
+# PSR Standards
+
+Math PHP follows the following PSR coding standards:
+
+ * PSR-1 - Basic coding standard (http://www.php-fig.org/psr/psr-1/)
+ * PSR-2 - Coding style guide (http://www.php-fig.org/psr/psr-2/)
+ * PSR-4 - Autoloader (http://www.php-fig.org/psr/psr-4/)
+
+There are two exceptions to PSR-2 coding style:
+
+ * Camel case method names is followed, but with the exception for mathematical function names that use Greek letters, such as γ and Γ. However, these are only acceptable for internal usage as they reduce visual complexity of large formulas. They are not acceptable for public API methods.
+ * Line length limit of 80 characters is not enforced. We live in an age with HD wide screen monitors. It is OK to go beyond 80 characters, but keep it reasonable.
+
+Here is the [https://github.com/markrogoyski/math-php/blob/master/coding_standard.xml](coding standard configuration) for PHPCS.
+
+# Style Guide
+
+## Variable Names
+
+Use descriptive variable names. Where applicable, use concise mathematical symbols that match the equation or formula being implemented.
+
+For example, if you were computing variance:
+
+prefer: ```σ² = $∑⟮xᵢ − μ⟯² / $ν;```
+
+to: ```$variance = $sum_of_squared_deviations_x_against_mean / $degrees_of_freedom;```
+
+Math PHP is a modern PHP library and makes use of Unicode. There is no reason to limit variable names to the 26 English letters. Just make sure that all variables and equations are fully documented so the variable names are clear when they come up.
+
+## Code in Paragraphs
+
+Code in paragraphs. Related code will go together in a block like a paragraph. When the focus changes, add an extra newline and start a new block (a new paragraph).
+
+Example:
+```php
+public function someFunction(int $a, int $b)
+{
+    // Validate inputs (Validation block)
+    if ($a < 0) {
+      throw new \Exception('A must be >= 0');
+    }
+    if ($b == 0) {
+      throw new \Exception ('B must not == 0');
+    }
+
+    // Use XYZ method to compute e (Computation block)
+    $c = $a + b;
+    $d = $c + $a + 9;
+    $e = $c + d;
+
+    // (Final block)
+    return $e;
+}
+```
+
+Note: In real code you would use better descriptions of the code blocks.
+
+## Line up code
+
+Code that is visually aligned has less visual complexity, and is easier to comprehend. Where applicable, format code so things are lined up.
+
+Example of unaligned code (bad):
+```php
+$x = 12;
+$x2 = 5;
+$sum = $x + $x2;
+```
+
+Example of aligned code (good):
+```php
+$x   = 12;
+$x2  = 5;
+$sum = $x + $x2;
+```
+
+# PHPDocBlock Method Documentation
+
+All methods will be documented with PHPDocBlock.
+
+Learn more about [https://phpdoc.org/docs/latest/getting-started/your-first-set-of-documentation.html](PHPDocBlock)
+
+# General Documentation
+
+## Formulas and Equations
+
+Document formulas, equations, and methods used to implement mathematical calculations and methods, etc. Document them in the method's PHPDocBlock. Use formal math notation with English explanations. Explain what each variable is.
