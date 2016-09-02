@@ -13,3 +13,13 @@ Learn more about [PHPUnit](http://www.phpunit.de/).
 # Coding Standards
 
 All code must follow the Math PHP [coding standards](https://github.com/markrogoyski/math-php/wiki/Coding-Standards).
+
+# Project Organization
+
+```
+src/   <- code goes here
+tests/ <- unit tests go here
+```
+
+Namespaces designate different fields of math, and within each namespace may be further designations within the field. Code should go in the appropriate namespace. A new namespace may be necessary if it is a new field of math not currently implemented in Math PHP.
+
