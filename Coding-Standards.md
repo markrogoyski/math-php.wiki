@@ -103,3 +103,5 @@ Learn more about [PHPDocBlock](https://phpdoc.org/docs/latest/getting-started/yo
 ## Formulas and Equations
 
 Document formulas, equations, and methods used to implement mathematical calculations and methods, etc. Document them in the method's PHPDocBlock. Use formal math notation with English explanations. Explain what each variable is.
+
+Provide links or formal citations for algorithms, equations, formulas, etc. This is a math library--there is nothing original here. Documentation of what formula or method is used allows the user to learn more about the math involved, and verify that methods do what they are supposed to do.
