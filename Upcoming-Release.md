@@ -2,17 +2,17 @@
 
 ### New Features
 
-* One-way ANOVA (```Statistics```)
-* χ² Table (```Probability\Distribution\Table```)
-* Five number summary (```Statistics\Descriptive```)
-* Simple sum of squares (```Statistics\RandomVariable```)
+* One-way ANOVA (```Math\Statistics\ANOVA```)
+* χ² Table (```Math\Probability\Distribution\Table```)
+* Five number summary (```Math\Statistics\Descriptive```)
+* Simple sum of squares (```Math\Statistics\RandomVariable```)
 
 ### Improvements
 
-* Refactor probability distribution tables (```Probability\Distribution\Table```)
+* Refactor probability distribution tables (```Math\Probability\Distribution\Table```)
 * Minor refactors
 
 ### Backwards Incompatible Changes
 
 * Move probability distribution tables to new namespace
-  * From ```Probability``` to ```Probability\Distribution\Table```
+  * From ```Math\Probability``` to ```Math\Probability\Distribution\Table```
