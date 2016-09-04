@@ -2,8 +2,10 @@
 
 ### New Features
 
+* One-way ANOVA (```Statistics```)
 * χ² Table (```Probability\Distribution\Table```)
 * Five number summary (```Statistics\Descriptive```)
+* Simple sum of squares (```Statistics\RandomVariable```)
 
 ### Improvements
 
