@@ -16,3 +16,37 @@
 
 * Move probability distribution tables to new namespace
   * From ```Math\Probability``` to ```Math\Probability\Distribution\Table```
+
+## v0.1.0 - 2016-09-02
+
+### New Features
+
+ * Algebra
+ * Functions
+   - Map
+   - Special Functions
+ * Linear Algebra
+   - Matrix
+   - Vector
+ * Numerical Analysis
+   - Numerical Integration
+   - Root Finding
+ * Probability
+     - Combinatorics
+     - Distributions
+         * Continuous
+         * Discrete
+     - Standard Normal Table (Z Table)
+     - t Distribution Table
+ * Sequences
+     - Basic
+     - Advanced
+ * Statistics
+     - Averages
+     - Correlation
+     - Descriptive
+     - Distributions
+     - Experiments
+     - Random Variables
+     - Regressions
+     - Significance Testing
