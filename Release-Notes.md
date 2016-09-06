@@ -1,3 +1,10 @@
+## v0.3.0 - 2016-09-06
+
+### New Features
+
+* Lagrange polynomials (\Math\NumericalAnalysis\Interpolation)
+* Function arithmetic (\Math\Functions\Arithmetic)
+
 ## v0.2.0 - 2016-09-05
 
 ### New Features
