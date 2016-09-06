@@ -2,6 +2,7 @@
 
 ### New Features
 
+* Lagrange polynomials (\Math\NumericalAnalysis\Interpolation)
 * Function arithmetic (\Math\Functions\Arithmetic)
 
 ### Improvements
