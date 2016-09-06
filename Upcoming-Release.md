@@ -2,6 +2,8 @@
 
 ### New Features
 
+* Function arithmetic (\Math\Functions\Arithmetic)
+
 ### Improvements
 
 ### Backwards Incompatible Changes
