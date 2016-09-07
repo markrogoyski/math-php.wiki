@@ -1,8 +1,9 @@
 ## Next Release - v0.5.0
 
 ### New Features
-* Numerical Differentiation (\Math\NumericalAnalysis)
-* Three Point Formula (\Math\NumericalAnalysis\NumericalDifferentiation)
+* Numerical Differentiation (\Math\NumericalAnalysis\NumericalDifferentiation)
+* Three Point Formula (\Math\NumericalAnalysis\NumericalDifferentiation\ThreePointFormula)
+* Two-way ANOVA (\Math\Statistics\ANOVA)
 
 ### Improvements
 
