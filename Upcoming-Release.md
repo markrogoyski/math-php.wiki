@@ -2,6 +2,8 @@
 
 ### New Features
 
+* Nevilles Method (\Math\NumericalAnalysis\Interpolation)
+
 ### Improvements
 
 ### Backwards Incompatible Changes
