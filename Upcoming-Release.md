@@ -3,6 +3,7 @@
 ### New Features
 
 * Nevilles Method (\Math\NumericalAnalysis\Interpolation)
+* Newton Polynomial (\Math\NumericalAnalysis\Interpolation)
 
 ### Improvements
 
