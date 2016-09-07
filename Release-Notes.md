@@ -1,3 +1,10 @@
+## v0.4.0 - 2016-09-07
+
+### New Features
+
+* Nevilles Method (\Math\NumericalAnalysis\Interpolation)
+* Newton Polynomial (\Math\NumericalAnalysis\Interpolation)
+
 ## v0.3.0 - 2016-09-06
 
 ### New Features
