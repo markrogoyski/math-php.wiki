@@ -1,9 +1,6 @@
-## Next Release - v0.3.0
+## Next Release - v0.4.0
 
 ### New Features
-
-* Lagrange polynomials (\Math\NumericalAnalysis\Interpolation)
-* Function arithmetic (\Math\Functions\Arithmetic)
 
 ### Improvements
 
