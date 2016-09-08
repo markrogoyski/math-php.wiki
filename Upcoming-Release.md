@@ -2,7 +2,8 @@
 
 ### New Features
 * Numerical Differentiation (\Math\NumericalAnalysis\NumericalDifferentiation)
-* Three Point Formula (\Math\NumericalAnalysis\NumericalDifferentiation\ThreePointFormula)
+  * Three Point Formula (\Math\NumericalAnalysis\NumericalDifferentiation\ThreePointFormula)
+  * Five Point Formula (\Math\NumericalAnalysis\NumericalDifferentiation\FivePointFormula)
 * Two-way ANOVA (\Math\Statistics\ANOVA)
 
 ### Improvements
