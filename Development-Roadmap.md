@@ -65,6 +65,9 @@ Features planned for future development or consideration. A list of topics as th
 * Partial correlation
 * Semi-partial correlation
 
+## Distributions
+* Histograms
+
 ## Experiments
 * Comparison of proportions
 * Maximum likelihood estimation
