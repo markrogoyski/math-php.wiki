@@ -8,6 +8,19 @@ Math PHP is licensed under the MIT License. [Read the license](https://github.co
 
 All Math PHP code is tested with PHPUnit. The goal is 100% test coverage. For code to be accepted into Math PHP it **must** have unit tests.
 
+When writing tests, the preferred pattern is to make a generic test that uses a data provider. Then, provide many sample inputs and outputs to thoroughly test the function.
+
+Things to test:
+* Normal expected use cases (many of these)
+* Edge cases
+  * 0
+  * 1
+  * negative numbers
+  * small inputs
+  * large inputs
+  * empty input
+  * etc.
+
 Learn more about [PHPUnit](http://www.phpunit.de/).
 
 ## Coding Standards
