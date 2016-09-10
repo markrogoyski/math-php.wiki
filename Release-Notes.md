@@ -1,3 +1,9 @@
+## v0.6.0 - 2016-09-10
+
+### New Features
+* Polynomial class
+* Vector cross product
+
 ## v0.5.0 - 2016-09-07
 
 ### New Features
