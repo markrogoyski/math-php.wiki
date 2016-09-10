@@ -1,8 +1,6 @@
-## Next Release - v0.6.0
+## Next Release - v0.7.0
 
 ### New Features
-* Polynomial class
-* Vector cross product
 
 ### Improvements
 
