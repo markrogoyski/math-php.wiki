@@ -1,3 +1,8 @@
+## v0.6.1 - 2016-09-11
+
+### Improvements
+* Fix matrix determinant calculation
+
 ## v0.6.0 - 2016-09-10
 
 ### New Features
