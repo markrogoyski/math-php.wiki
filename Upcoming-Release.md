@@ -3,5 +3,6 @@
 ### New Features
 
 ### Improvements
+* Add getters to Polynomial for degree and coefficients
 
 ### Backwards Incompatible Changes
