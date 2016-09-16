@@ -22,14 +22,11 @@ Features planned for future development or consideration. A list of topics as th
 * F norm
 * QR decomposition
 * Householder transformation
-* LU decomposition without pivoting
-* Crout decomposition/reduction
+* LU-Crout decomposition/reduction
 * Orthogonal matrix
 * Diagonalization
 * REF (not reduced)
 * Rank
-* Solving system of equations
-  * Forward/back substitution
 * Tensors
 * Covariance matrix
 * Eigen value
