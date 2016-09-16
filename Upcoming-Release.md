@@ -2,8 +2,10 @@
 
 ### New Features
 * Matrix solve linear system of equations
+* Noncentral T distribution
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
+* Improvements to gamma function
 
 ### Backwards Incompatible Changes
