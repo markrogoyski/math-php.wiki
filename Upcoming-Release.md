@@ -4,6 +4,7 @@
 * Matrix solve linear system of equations
 * Noncentral T distribution
 * Piecewise function class
+* Initial Finance class (pmt function)
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
