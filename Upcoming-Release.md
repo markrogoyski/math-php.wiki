@@ -5,6 +5,7 @@
 * Noncentral T distribution
 * Piecewise function class
 * Initial Finance class (pmt function)
+* Vector scalar multiplication
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
