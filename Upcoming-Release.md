@@ -3,6 +3,7 @@
 ### New Features
 * Matrix solve linear system of equations
 * Noncentral T distribution
+* Piecewise function class
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
