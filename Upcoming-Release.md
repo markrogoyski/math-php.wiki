@@ -8,6 +8,7 @@
 * Vector scalar multiplication
 * Vector normalization
 * Vector scalar division
+* Vector perpendicular operator
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
