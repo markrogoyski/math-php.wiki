@@ -9,7 +9,8 @@
 * Vector normalization
 * Vector scalar division
 * Vector perpendicular operator
-* Vector projections and perp
+* Vector projections
+* Vector perp and perp dot product
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
