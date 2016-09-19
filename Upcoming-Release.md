@@ -9,6 +9,7 @@
 * Vector normalization
 * Vector scalar division
 * Vector perpendicular operator
+* Vector projections and perp
 
 ### Improvements
 * Add getters to Polynomial for degree and coefficients
