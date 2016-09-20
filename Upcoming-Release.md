@@ -5,3 +5,4 @@
 ### Improvements
 
 ### Backwards Incompatible Changes
+* Some null return values changed to NAN when computation is invalid
