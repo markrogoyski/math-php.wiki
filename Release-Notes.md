@@ -1,3 +1,14 @@
+## v0.9.0 - 2016-09-22
+
+### New Features
+* Set Theory
+* Matrix kronecker product
+* Matrix augment below
+
+### Backwards Incompatible Changes
+* Some null return values changed to NAN when computation is invalid
+
+
 ## v0.7.0 - 2016-09-19
 
 ### New Features
