@@ -2,6 +2,8 @@
 
 ### New Features
 * Set Theory
+* Matrix kronecker product
+* Matrix augment below
 
 ### Improvements
 
