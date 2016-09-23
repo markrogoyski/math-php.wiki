@@ -2,7 +2,9 @@ Thank you in your interest in contributing to make Math PHP even better!
 
 ## License
 
-Math PHP is licensed under the MIT License. [Read the license](https://github.com/markrogoyski/math-php/blob/master/LICENSE.txt).
+Math PHP is licensed under the MIT License.
+
+[Read the license](https://github.com/markrogoyski/math-php/blob/master/LICENSE.txt).
 
 ## Unit Tests
 
@@ -35,4 +37,12 @@ tests/ <- unit tests go here
 ```
 
 Namespaces designate different fields of math, and within each namespace may be further designations within the field. Code should go in the appropriate namespace. A new namespace may be necessary if it is a new field of math not currently implemented in Math PHP.
+
+## Git Workflow
+
+Math PHP is developed using Gitflow.
+
+The basic idea is that the develop branch is the main public branch, and every commit to develop is a possible release candidate. Do your development in a feature branch and merge to develop when ready to submit a pull request. Master branch is only for releases merged from develop.
+
+[Learn more about Gitflow.](http://nvie.com/posts/a-successful-git-branching-model/)
 
