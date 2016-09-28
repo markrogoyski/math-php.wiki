@@ -4,6 +4,7 @@
 * Clamped Cubic Spline Interpolation
 
 ### Improvements
+* Refactor interpolation techniques
 
 ### Backwards Incompatible Changes
 
