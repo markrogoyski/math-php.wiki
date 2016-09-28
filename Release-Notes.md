@@ -1,3 +1,9 @@
+## v0.9.0 - 2016-09-27
+
+### New Features
+* Natural cubic spline interpolation
+* Vector direct product
+
 ## v0.8.0 - 2016-09-22
 
 ### New Features
