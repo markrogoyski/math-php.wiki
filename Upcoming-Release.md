@@ -2,6 +2,7 @@
 
 ### New Features
 * Clamped Cubic Spline Interpolation
+* Custom variable in Polynomial class
 
 ### Improvements
 * Refactor interpolation techniques
