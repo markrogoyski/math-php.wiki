@@ -1,3 +1,9 @@
+## v0.10.00 - 2016-09-28
+
+### New Features
+* Clamped Cubic Spline Interpolation
+* Custom variable in Polynomial class
+
 ## v0.9.0 - 2016-09-27
 
 ### New Features
