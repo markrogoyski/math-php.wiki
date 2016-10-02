@@ -5,4 +5,4 @@
 ### Improvements
 
 ### Backwards Incompatible Changes
-
+* Change root namespace from Math to MathPHP
