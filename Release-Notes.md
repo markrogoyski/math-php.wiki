@@ -1,3 +1,9 @@
+## v0.11.0 - 2016-10-01
+
+### Backwards Incompatible Changes
+* Change root namespace from Math to MathPHP
+  * (Run composer update to update autoloader)
+
 ## v0.10.00 - 2016-09-28
 
 ### New Features
