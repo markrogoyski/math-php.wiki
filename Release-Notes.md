@@ -4,7 +4,7 @@
 * Change root namespace from Math to MathPHP
   * (Run composer update to update autoloader)
 
-## v0.10.00 - 2016-09-28
+## v0.10.0 - 2016-09-28
 
 ### New Features
 * Clamped Cubic Spline Interpolation
