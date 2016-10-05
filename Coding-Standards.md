@@ -75,6 +75,12 @@ $x2  = 5;
 $sum = $x + $x2;
 ```
 
+## Type hinting
+
+Use type hinting for method parameters and return values. When type hinting a class, use the most generic interface or parent/abstract class if appropriate.
+
+If there is ambiguity if a number may be a float or an int, omit the type hint.
+
 # PHPDocBlock Method Documentation
 
 All methods will be documented with PHPDocBlock. Each method must include the method name, a brief description of the method, a formula or equation if appropriate, explanation of the formula, equation, or method used, and document any parameters, return value, and exceptions. If applicable, provide citations if referenced.
