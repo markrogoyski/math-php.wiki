@@ -95,7 +95,7 @@ All methods will be documented with PHPDocBlock. Each method must include the me
  * @return int
  * @throws Exception if x > b
  */
-public function sum(int $x, int $y)
+public function sum(int $x, int $y): int
 ```
 
 Learn more about [PHPDocBlock](https://phpdoc.org/docs/latest/getting-started/your-first-set-of-documentation.html)
