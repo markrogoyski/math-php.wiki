@@ -23,6 +23,8 @@ Things to test:
   * empty input
   * etc.
 
+Document where test data came from. If test data is from a known definitive source, provide a link to the source. If the test data was created from an online mathematical calculator or cross referenced with another mathematical library such as R or Excel, document the source.
+
 Learn more about [PHPUnit](http://www.phpunit.de/).
 
 ## Coding Standards
