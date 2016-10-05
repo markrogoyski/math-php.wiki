@@ -27,6 +27,8 @@ to: ```$variance = $sum_of_squared_deviations_x_against_mean / $degrees_of_freed
 
 Math PHP is a modern PHP library and makes use of Unicode. There is no reason to limit variable names to the 26 English letters. Just make sure that all variables and equations are fully documented so the variable names are clear when they come up.
 
+However, public user-facing names such as API method names and keys of arrays returned from methods should use standard English ASCII text names.
+
 ## Code in Paragraphs
 
 Code in paragraphs. Related code will go together in a block like a paragraph. When the focus changes, add an extra newline and start a new block (a new paragraph).
