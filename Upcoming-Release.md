@@ -7,6 +7,9 @@
 * Effect size ω² (omega-squared)
 * Effect size Cohen's ƒ²
 * Effect size Cohen's q
+* Effect size Cohen's d
+* Effect size Hedges' g
+* Effect size Glass' Δ (glass' delta)
 
 ### Improvements
 * Replace mt_rand with random_int
