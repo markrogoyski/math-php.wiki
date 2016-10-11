@@ -6,7 +6,13 @@ Features planned for future development or consideration. A list of topics as th
 # Finance
 ## Investing
 * Compound interest
-* What other topics would make sense here?
+* Future value
+* Present value
+* Net present value
+* Internal rate of return
+* Modified rate of return
+* Number of periodic payments
+* Rate of interest per period
 
 ## Quantitative Finance?
 
@@ -47,13 +53,9 @@ Features planned for future development or consideration. A list of topics as th
 * Studentized range
 * Hypergeometric distribution
 
-# Set Theory
-* Set class, set operations
-
 # Statistics
 
 ## ANOVA
-* Two-way ANOVA
 * Hartley's test
 
 ## Correlation
@@ -84,11 +86,8 @@ Features planned for future development or consideration. A list of topics as th
 
 ## Significance Testing
 * Effect size
-  * Cohen’s D
   * Effect-size correlation, rY
   * Tukey's test
-  * Glass delta
-  * Hedges g
 
 ## Other
 * Wald test
