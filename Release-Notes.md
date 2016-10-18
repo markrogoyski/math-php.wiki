@@ -1,3 +1,11 @@
+## v0.13.0 - 2016-10-17
+
+### New Features
+* Custom exception classes
+
+### Improvements
+* Refactor exceptions to use custom exception classes
+
 ## v0.12.0 - 2016-10-06
 
 ### New Features
