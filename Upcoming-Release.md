@@ -1,7 +1,6 @@
-## Next Release - v0.14.0
+## Next Release - v0.15.0
 
 ### New Features
-* Look-and-say sequence
 
 ### Improvements
 
