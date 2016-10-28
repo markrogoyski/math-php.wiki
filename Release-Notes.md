@@ -1,3 +1,8 @@
+## v0.14.0 - 2016-10-28
+
+### New Features
+* Look-and-say sequence
+
 ## v0.13.0 - 2016-10-17
 
 ### New Features
