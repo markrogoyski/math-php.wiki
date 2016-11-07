@@ -2,6 +2,7 @@
 
 ### New Features
 * Lazy caterer's sequence
+* Magic squares sequence
 
 ### Improvements
 
