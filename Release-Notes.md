@@ -1,3 +1,9 @@
+## v0.15.0 - 2016-11-10
+
+### New Features
+* Lazy caterer's sequence
+* Magic squares sequence
+
 ## v0.14.0 - 2016-10-28
 
 ### New Features
