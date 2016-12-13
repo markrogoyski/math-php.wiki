@@ -2,6 +2,7 @@
 
 ### New Features
 * Bhattacharyya distance
+* Kullback-Leibler divergence
 
 ### Improvements
 
