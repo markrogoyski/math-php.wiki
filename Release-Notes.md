@@ -1,3 +1,16 @@
+## v.0.16.0 - 2016-12-18
+
+### New Features
+* Information Theory
+ * Shannon entropy (bits, nats, hartleys)
+ * Cross entropy
+ * Bhattacharyya distance
+ * Kullback-Leibler divergence
+ * Hellinger distance
+ * Jensen-Shannon divergence
+* Linear Algebra
+ * vectorMultiply method on Matrix to return Vector when multiply with a Vector
+
 ## v0.15.0 - 2016-11-10
 
 ### New Features
