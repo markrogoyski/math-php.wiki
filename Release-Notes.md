@@ -1,3 +1,8 @@
+## v0.17.0 - 2016-12-21
+
+### New Features
+* Two-sample z significance test
+
 ## v.0.16.0 - 2016-12-18
 
 ### New Features
