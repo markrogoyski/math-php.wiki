@@ -2,6 +2,7 @@
 
 ### New Features
 * Joint entropy
+* Rényi entropy
 
 ### Improvements
 
