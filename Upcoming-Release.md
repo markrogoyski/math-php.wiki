@@ -3,6 +3,7 @@
 ### New Features
 * Joint entropy
 * Rényi entropy
+* Perplexity
 
 ### Improvements
 
