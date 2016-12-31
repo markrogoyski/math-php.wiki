@@ -1,3 +1,13 @@
+## v0.19.0 - 2016-12-31
+
+### New Features
+* Matrix sample mean
+* Matrix mean deviation form
+* Covariance matrix
+* Matrix representation as array of column vectors
+* Finance future value
+* Finance present value
+
 ## v0.18.0 - 2016-12-28
 
 ### New Features
