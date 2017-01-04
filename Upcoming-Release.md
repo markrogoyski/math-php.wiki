@@ -5,7 +5,7 @@
 * Finance rate function
 
 ### Improvements
-*Update Newton's Method to handle non-convergence and infinite slopes.
+* Update Newton's Method to handle non-convergence and infinite slopes.
 
 ### Backwards Incompatible Changes
 
