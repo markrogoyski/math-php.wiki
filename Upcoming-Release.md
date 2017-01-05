@@ -3,6 +3,7 @@
 ### New Features
 * Finance net present value
 * Finance rate function
+* Finance internal rate of return
 
 ### Improvements
 * Update Newton's Method to handle non-convergence and infinite slopes.
