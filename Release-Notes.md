@@ -1,3 +1,15 @@
+## v0.20.0 - 2017-01-12
+
+### New Features
+* Finance net present value
+* Finance rate function
+* Finance internal rate of return
+* Finance modified internal rate of return
+* Finance payment periods of an annuity
+
+### Improvements
+* Update Newton's Method to handle non-convergence and infinite slopes.
+
 ## v0.19.0 - 2016-12-31
 
 ### New Features
