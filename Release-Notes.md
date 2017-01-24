@@ -1,3 +1,11 @@
+## v0.21.0 - 2017-01-23
+
+### New Features
+* Finance interest payment
+* Finance principle payment on an annuity
+* Finance payback
+* Make files for unit tests, linting, and code coverage
+
 ## v0.20.0 - 2017-01-12
 
 ### New Features
