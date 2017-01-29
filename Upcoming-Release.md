@@ -7,6 +7,7 @@
  * Mean resultant length
  * Circular variance
  * Circular standard deviation
+ * Describe
 * Finance profitability index
 
 ### Improvements
