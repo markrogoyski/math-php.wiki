@@ -1,3 +1,18 @@
+## v0.22.0 - 2017-01-31
+
+### New Features
+* Circular statistics (directional statistics)
+ * Circular mean
+ * Resultant length
+ * Mean resultant length
+ * Circular variance
+ * Circular standard deviation
+ * Describe
+* Finance profitability index
+
+### Improvements
+* Update Finance payback to be both simple and discounted payback
+
 ## v0.21.0 - 2017-01-23
 
 ### New Features
