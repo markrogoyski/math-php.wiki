@@ -1,3 +1,15 @@
+## v0.23.0 - 2017-03-12
+
+### New Features
+* Number Theory - Integers
+ * Perfect powers
+* Advanced Sequences
+ * Perfect powers
+ * Not perfect powers
+ * Primes up to n
+* Algebra
+ * Quadratic equation
+
 ## v0.22.0 - 2017-01-31
 
 ### New Features
