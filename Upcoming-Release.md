@@ -1,14 +1,6 @@
-## Next Release - v0.23.0
+## Next Release - v0.24.0
 
 ### New Features
-* Number Theory - Integers
- * Perfect powers
-* Advanced Sequences
- * Perfect powers
- * Not perfect powers
- * Primes up to n
-* Algebra
- * Quadratic equation
 
 ### Improvements
 
