@@ -6,6 +6,7 @@
 * Advanced Sequences
  * Perfect powers
  * Not perfect powers
+ * Primes up to n
 
 ### Improvements
 
