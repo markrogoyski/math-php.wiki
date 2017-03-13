@@ -7,6 +7,8 @@
  * Perfect powers
  * Not perfect powers
  * Primes up to n
+* Algebra
+ * Quadratic equation
 
 ### Improvements
 
