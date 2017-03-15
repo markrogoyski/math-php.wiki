@@ -3,6 +3,7 @@
 ### New Features
 
 ### Improvements
+* Improved quadratic equation edge case handling
 
 ### Backwards Incompatible Changes
 
