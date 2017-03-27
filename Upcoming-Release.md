@@ -5,6 +5,7 @@
 * Algebra cubic equation
 * Matrix Kronecker sum
 * Vector Kronecker product
+* Number theory prime factorization
 
 ### Improvements
 * Improved quadratic equation edge case handling
