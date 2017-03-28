@@ -4,6 +4,7 @@
 * Matrix
   * isSingular
   * isNonsingular
+  * isInvertible
 
 ### Improvements
 
