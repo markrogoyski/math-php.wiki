@@ -1,21 +1,5 @@
 Features planned for future development or consideration. A list of topics as they come up so they are recorded somewhere to be considered at a later time. Some items are just ideas and still need to be fleshed out. This is not an exhaustive list of potential future development features.
 
-# Algebra
-* Prime factorization
-
-# Finance
-## Investing
-* Compound interest
-* Future value
-* Present value
-* Net present value
-* Internal rate of return
-* Modified rate of return
-* Number of periodic payments
-* Rate of interest per period
-
-## Quantitative Finance?
-
 # Graph Theory
 * Graph object, operations
 * Things like number of edges for number of vertices
@@ -37,7 +21,6 @@ Features planned for future development or consideration. A list of topics as th
 * Covariance matrix
 * Eigen value
 * SVD - singular value decomposition
-
 
 # Probability
 ## Combinatorics
@@ -98,3 +81,4 @@ Features planned for future development or consideration. A list of topics as th
 * Kernel functions
 * Bessel functions
 * Bayesian statistics
+* Quantitative Finance
