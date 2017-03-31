@@ -5,6 +5,11 @@
   * isSingular
   * isNonsingular
   * isInvertible
+  * leadingPrincipalMinor
+  * isPositiveDefinite
+  * isPositiveSemidefinite
+  * isNegativeDefinite
+  * isNegativeSemidefinite
 
 ### Improvements
 
