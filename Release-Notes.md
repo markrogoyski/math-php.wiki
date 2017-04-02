@@ -1,3 +1,24 @@
+## v0.25.0 - 2017-04-01
+
+### New Features
+* Matrix
+  * isSingular
+  * isNonsingular
+  * isInvertible
+  * leadingPrincipalMinor
+  * isPositiveDefinite
+  * isPositiveSemidefinite
+  * isNegativeDefinite
+  * isNegativeSemidefinite
+* Number Theory
+  * Integer coprime
+* Arithmetic
+  * digitSum
+  * digitalRoot
+* Basic sequences
+  * digitSum
+  * digitalRoot
+
 ## v0.24.0 - 2017-03-26
 
 ### New Features
