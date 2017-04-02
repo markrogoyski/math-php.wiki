@@ -1,23 +1,6 @@
-## Next Release - v0.25.0
+## Next Release - v0.26.0
 
 ### New Features
-* Matrix
-  * isSingular
-  * isNonsingular
-  * isInvertible
-  * leadingPrincipalMinor
-  * isPositiveDefinite
-  * isPositiveSemidefinite
-  * isNegativeDefinite
-  * isNegativeSemidefinite
-* Number Theory
-  * Integer coprime
-* Arithmetic
-  * digitSum
-  * digitalRoot
-* Basic sequences
-  * digitSum
-  * digitalRoot
 
 ### Improvements
 
