@@ -10,6 +10,8 @@
   * isPositiveSemidefinite
   * isNegativeDefinite
   * isNegativeSemidefinite
+* Number Theory
+  * Integer coprime
 
 ### Improvements
 
