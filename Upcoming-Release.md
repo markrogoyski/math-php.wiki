@@ -12,6 +12,9 @@
   * isNegativeSemidefinite
 * Number Theory
   * Integer coprime
+* Arithmetic
+  * digitSum
+  * digitalRoot
 
 ### Improvements
 
