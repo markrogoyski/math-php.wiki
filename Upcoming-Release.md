@@ -15,6 +15,9 @@
 * Arithmetic
   * digitSum
   * digitalRoot
+* Basic sequences
+  * digitSum
+  * digitalRoot
 
 ### Improvements
 
