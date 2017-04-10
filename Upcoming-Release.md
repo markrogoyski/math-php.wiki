@@ -3,6 +3,10 @@
 ### New Features
 * Initial Complex number class
 * Initial Eigenvalue strategy class (2x2 and 3x3 matrices using root equations)
+* Matrix
+  * isLowerTriangular
+  * isUpperTriangular
+  * isTriangular
 * Beta function convenience method
 
 ### Improvements
