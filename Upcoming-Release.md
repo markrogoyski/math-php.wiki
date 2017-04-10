@@ -7,6 +7,7 @@
   * isLowerTriangular
   * isUpperTriangular
   * isTriangular
+  * isDiagonal
 * Beta function convenience method
 
 ### Improvements
