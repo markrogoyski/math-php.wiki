@@ -2,6 +2,7 @@
 
 ### New Features
 * Initial Complex number class
+* Complex number support to quadratic and cubic equations
 * Initial Eigenvalue strategy class (2x2 and 3x3 matrices using root equations)
 * Matrix
   * isLowerTriangular
