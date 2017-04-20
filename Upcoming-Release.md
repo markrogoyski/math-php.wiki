@@ -3,6 +3,7 @@
 ### New Features
 * Matrix isRref
 * Quartic function roots
+* Exchange matrix
 
 ### Improvements
 
