@@ -1,9 +1,16 @@
 ## Next Release - v0.27.0
 
 ### New Features
-* Matrix isRref
+* Matrix
+  * isRref
+  * Exchange matrix
+  * isInvolutory
+  * isSignature
 * Quartic function roots
-* Exchange matrix
+* Trigonometry unit circle
+* Integer
+  * isOdd
+  * isEven
 
 ### Improvements
 
