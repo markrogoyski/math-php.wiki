@@ -6,6 +6,7 @@
   * Exchange matrix
   * isInvolutory
   * isSignature
+  * Hilbert matrix
 * Quartic function roots
 * Trigonometry unit circle
 * Integer
