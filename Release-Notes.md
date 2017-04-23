@@ -1,3 +1,22 @@
+## v0.27.0 - 2017-04-23
+
+### New Features
+* Matrix
+  * Cholesky decomposition
+  * isRref
+  * Exchange matrix
+  * isInvolutory
+  * isSignature
+  * Hilbert matrix
+  * isUpperBidiagonal
+  * isLowerBidiagonal
+  * isBidiagonal
+* Quartic function roots
+* Trigonometry unit circle
+* Integer
+  * isOdd
+  * isEven
+
 ## v0.26.0 - 2017-04-15
 
 ### New Features
