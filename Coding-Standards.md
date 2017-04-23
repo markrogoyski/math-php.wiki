@@ -29,9 +29,9 @@ Math PHP is a modern PHP library and makes use of Unicode. There is no reason to
 
 However, public user-facing names such as API method names and keys of arrays returned from methods should use standard English ASCII text names.
 
-For general descriptive names, use snake_case_with_underscores.
+For general descriptive names, use ```$snake_case_with_underscores```.
 
-When mathematical custom has a variable name that is commonly used, use that if it is reasonable to do so. For example, $A to represent a matrix.
+When mathematical custom has a variable name that is commonly used, use that if it is reasonable to do so. For example, ```$A``` to represent a matrix.
 
 ## Method Names
 
