@@ -2,13 +2,13 @@ Thank you in your interest in contributing to make Math PHP even better!
 
 ## License
 
-Math PHP is licensed under the MIT License.
+MathPHP is licensed under the MIT License.
 
 [Read the license](https://github.com/markrogoyski/math-php/blob/master/LICENSE.txt).
 
 ## Unit Tests
 
-All Math PHP code is tested with PHPUnit. The goal is beyond 100% test coverage. For code to be accepted into Math PHP it **must** have unit tests.
+All Math PHP code is tested with PHPUnit. The goal is beyond 100% test coverage. For code to be accepted into MathPHP it **must** have unit tests.
 
 When writing tests, the preferred pattern is to make a generic test that uses a data provider. Then, provide many sample inputs and outputs to thoroughly test the function.
 
@@ -40,7 +40,7 @@ src/   <- code goes here
 tests/ <- unit tests go here
 ```
 
-Namespaces designate different fields of math, and within each namespace may be further designations within the field. Code should go in the appropriate namespace. A new namespace may be necessary if it is a new field of math not currently implemented in Math PHP.
+Namespaces designate different fields of math, and within each namespace may be further designations within the field. Code should go in the appropriate namespace. A new namespace may be necessary if it is a new field of math not currently implemented in MathPHP.
 
 ## Git Workflow
 
