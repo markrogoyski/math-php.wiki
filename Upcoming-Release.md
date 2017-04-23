@@ -2,11 +2,15 @@
 
 ### New Features
 * Matrix
+  * Cholesky decomposition
   * isRref
   * Exchange matrix
   * isInvolutory
   * isSignature
   * Hilbert matrix
+  * isUpperBidiagonal
+  * isLowerBidiagonal
+  * isBidiagonal
 * Quartic function roots
 * Trigonometry unit circle
 * Integer
