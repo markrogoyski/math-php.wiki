@@ -8,7 +8,7 @@ Math PHP is licensed under the MIT License.
 
 ## Unit Tests
 
-All Math PHP code is tested with PHPUnit. The goal is 100% test coverage. For code to be accepted into Math PHP it **must** have unit tests.
+All Math PHP code is tested with PHPUnit. The goal is beyond 100% test coverage. For code to be accepted into Math PHP it **must** have unit tests.
 
 When writing tests, the preferred pattern is to make a generic test that uses a data provider. Then, provide many sample inputs and outputs to thoroughly test the function.
 
@@ -24,6 +24,8 @@ Things to test:
   * etc.
 
 Document where test data came from. If test data is from a known definitive source, provide a link to the source. If the test data was created from an online mathematical calculator or cross referenced with another mathematical library such as R or Excel, document the source.
+
+In addition to testing each specific function, it is a MathPHP testing standard to go beyond 100% code coverage by also testing mathematical axioms that make use of functions. Create unit tests that test axioms related to the functions you are working on.
 
 Learn more about [PHPUnit](http://www.phpunit.de/).
 
