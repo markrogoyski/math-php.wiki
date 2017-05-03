@@ -1,3 +1,16 @@
+## v0.28.0 - 2017-05-02
+
+### New Features
+* Matrix adjugate
+* Polynomial subtract
+
+### Improvements
+* Internal refactoring/improvements
+  * Tests namespace for unit tests
+  * Standardize method naming convention
+  * Update PHPUnit exception assertion
+  * Replace class strings in tests with class constants
+
 ## v0.27.0 - 2017-04-23
 
 ### New Features
