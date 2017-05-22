@@ -1,3 +1,19 @@
+## v0.29.0 - 2017-05-21
+
+### New Features
+- Matrix rank
+- ObjectArithmetic interface
+- Polynomial implements ObjectArithmetic
+- ObjectSquareMatrix
+- Polynomial negate
+
+### Improvements
+- Refactor Matrix REF algorithm
+- Refactor Matrix RREF algorithm
+- Support functions for better handling of infinitesimal floating-point zero-like quantities
+- Fix bug in Polynomial degree calculation
+- Refactored Polynomial::add() to be simpler and faster
+
 ## v0.28.0 - 2017-05-02
 
 ### New Features
