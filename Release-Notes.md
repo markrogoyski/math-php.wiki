@@ -1,3 +1,15 @@
+## v0.30.0 - 2017-06-11
+
+### New Features
+* Dirichlet multivariate distribution
+* Gamma distribution
+* Initial eigenvalue matrix method
+* Initial eigenvector matrix method
+* Confidence ellipse
+
+### Improvements
+* Internal Bitwise addition
+
 ## v0.29.0 - 2017-05-21
 
 ### New Features
