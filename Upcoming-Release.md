@@ -1,8 +1,6 @@
-## Next Release - v0.31.0
+## Next Release - v0.32.0
 
 ### New Features
-* Hypergeometric distribution
-* Discrete uniform distribution
 
 ### Improvements
 
