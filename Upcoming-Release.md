@@ -2,6 +2,7 @@
 
 ### New Features
 * Hypergeometric distribution
+* Discrete uniform distribution
 
 ### Improvements
 
