@@ -1,3 +1,9 @@
+## v0.31.0 - 2017-07-02
+
+### New Features
+* Hypergeometric distribution
+* Discrete uniform distribution
+
 ## v0.30.0 - 2017-06-11
 
 ### New Features
