@@ -2,6 +2,7 @@
 
 ### New Features
 * Matrix Crout decomposition
+* Categorical discrete distribution
 
 ### Improvements
 
