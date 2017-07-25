@@ -1,3 +1,9 @@
+## v0.32.0 - 2017-07-24
+
+### New Features
+* Matrix Crout decomposition
+* Categorical discrete distribution
+
 ## v0.31.0 - 2017-07-02
 
 ### New Features
