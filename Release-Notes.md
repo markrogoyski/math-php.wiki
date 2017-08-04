@@ -1,3 +1,8 @@
+## v0.33.0 - 2017-08-04
+
+### New Features
+- Kernel density estimation
+
 ## v0.32.0 - 2017-07-24
 
 ### New Features
