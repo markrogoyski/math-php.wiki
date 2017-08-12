@@ -1,3 +1,8 @@
+## v0.34.0 - 2017-08-12
+
+### New Features
+- Multivariate normal distribution
+
 ## v0.33.0 - 2017-08-04
 
 ### New Features
