@@ -2,6 +2,10 @@
 
 ### New Features
 * Matrix isTridiagonal
+* Matrix isUpperHessenberg
+* Matrix isLowerHessenberg
+* Matrix getSuperdiagonalElements
+* Matrix getSubdiagonalElements
 
 ### Improvements
 
