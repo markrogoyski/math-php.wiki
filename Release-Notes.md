@@ -1,3 +1,15 @@
+## v0.35.0 - 2017-08-20
+
+### New Features
+* Matrix isTridiagonal
+* Matrix isUpperHessenberg
+* Matrix isLowerHessenberg
+* Matrix getSuperdiagonalElements
+* Matrix getSubdiagonalElements
+
+### Improvements
+* [Issue 242 - documentation improvement](https://github.com/markrogoyski/math-php/issues/242)
+
 ## v0.34.0 - 2017-08-12
 
 ### New Features
