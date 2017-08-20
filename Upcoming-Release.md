@@ -8,6 +8,7 @@
 * Matrix getSubdiagonalElements
 
 ### Improvements
+* [Issue 242 - documentation](https://github.com/markrogoyski/math-php/issues/242)
 
 ### Backwards Incompatible Changes
 
