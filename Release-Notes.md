@@ -1,3 +1,12 @@
+## v0.36.0 - 2017-09-26
+
+### New Features
+* Rational number
+* Gamma distribution mean
+
+### Improvements
+* Add .gitignore file
+
 ## v0.35.0 - 2017-08-20
 
 ### New Features
