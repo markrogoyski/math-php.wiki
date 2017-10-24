@@ -1,3 +1,11 @@
+## v0.37.0 - 2017-10-23
+
+### Improvements
+- Change probability distributions to be objects instead of static methods
+
+### Backwards Incompatible Changes
+- Change probability distributions to be objects instead of static methods
+
 ## v0.36.0 - 2017-09-26
 
 ### New Features
