@@ -1,3 +1,10 @@
+## v0.38.0 - 2017-12-10
+
+### Improvements
+* Percentile reimplemented to use linear interpolation between closest ranks method - Second variant, C = 1
+* General code improvements
+* Better error and exception handling
+
 ## v0.37.0 - 2017-10-23
 
 ### Improvements
