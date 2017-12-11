@@ -3,6 +3,8 @@
 ### New Features
 
 ### Improvements
+* General code improvements
+* Better error and exception handling
 
 ### Backwards Incompatible Changes
 
