@@ -1,3 +1,12 @@
+## v0.41.0 - 2018-04-23
+
+### New Features
+* Arithmetic almostEqual
+
+### Improvements
+* Statistics\Average::mode improved to work with non-integer values
+* Various minor code improvements
+
 ## v0.40.0 - 2018-03-22
 
 ### New Features
