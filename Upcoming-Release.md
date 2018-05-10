@@ -7,6 +7,7 @@
 * Weighted correlation coefficient
 
 ### Improvements
+* Minor code improvements
 
 ### Backwards Incompatible Changes
 
