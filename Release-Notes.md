@@ -1,3 +1,14 @@
+## v0.42.0 - 2018-05-09
+
+### New Features
+* Weighted mean
+* Weighted sample variance
+* Weighted covariance
+* Weighted correlation coefficient
+
+### Improvements
+* Minor code improvements
+
 ## v0.41.0 - 2018-04-23
 
 ### New Features
