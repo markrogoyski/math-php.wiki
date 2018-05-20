@@ -3,6 +3,7 @@
 ### New Features
 * Arithmetic copySign
 * Matrix negate
+* Matrix isSkewSymmetric
 
 ### Improvements
 
