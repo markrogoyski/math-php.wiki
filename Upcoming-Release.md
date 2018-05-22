@@ -1,9 +1,6 @@
-## Next Release - v0.43.0
+## Next Release - v0.44.0
 
 ### New Features
-* Arithmetic copySign
-* Matrix negate
-* Matrix isSkewSymmetric
 
 ### Improvements
 
