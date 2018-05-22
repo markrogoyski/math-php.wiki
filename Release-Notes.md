@@ -1,3 +1,10 @@
+## v0.43.0 - 2018-05-21
+
+### New Features
+* Arithmetic copySign
+* Matrix negate
+* Matrix isSkewSymmetric
+
 ## v0.42.0 - 2018-05-09
 
 ### New Features
