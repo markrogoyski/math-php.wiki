@@ -1,3 +1,9 @@
+## v0.44.0 - 2018-08-29
+
+### Improvements
+- [[Issue 271]](https://github.com/markrogoyski/math-php/issues/271) Improvements to documentation
+- [[Issue 269]](https://github.com/markrogoyski/math-php/issues/269) Add closed-form inverse function for Exponential distribution
+
 ## v0.43.0 - 2018-05-21
 
 ### New Features
