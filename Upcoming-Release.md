@@ -1,10 +1,10 @@
-## Next Release - v0.44.0
+## Next Release - v0.45.0
 
 ### New Features
 
 ### Improvements
-- [[Issue 271]](https://github.com/markrogoyski/math-php/issues/271) Improvements to documentation
-- [[Issue 269]](https://github.com/markrogoyski/math-php/issues/269) Add closed-form inverse function for Exponential distribution
+- Add Beta distribution inverse quantile function
+- Improvements to Weibull distribution
 
 ### Backwards Incompatible Changes
 
