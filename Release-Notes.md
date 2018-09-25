@@ -1,3 +1,16 @@
+## v0.45.0 - 2018-09-24
+
+### Improvements
+- Add Beta distribution inverse quantile function
+- Improvements to Weibull distribution
+- Improvements to Cauchy distribution
+- Improvements to Laplace distribution
+- Improvements to Logistic distribution
+- Improvements to LogNormal distribution
+- Improvements to Normal distribution
+- Improvements to Pareto distribution
+- Improvements to Algebra cubic/quartic complex root handling
+
 ## v0.44.0 - 2018-08-29
 
 ### Improvements
