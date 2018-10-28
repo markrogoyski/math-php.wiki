@@ -1,3 +1,14 @@
+## v0.46.0 - 2018-10-28
+
+### New Features
+* NumberTheory isPerfectNumber
+* Sequence perfectNumber
+
+### Improvements
+* Improve README documentation for continuous distributions
+* Updates to build tools
+* General improvements
+
 ## v0.45.0 - 2018-09-24
 
 ### Improvements
