@@ -6,6 +6,7 @@
 
 ### Improvements
 * Improve README documentation for continuous distributions
+* Updates to build tools
 
 ### Backwards Incompatible Changes
 
