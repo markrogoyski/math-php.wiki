@@ -2,6 +2,7 @@
 
 ### New Features
 * Beta distribution median
+* Exponential distribution median
 
 ### Improvements
 
