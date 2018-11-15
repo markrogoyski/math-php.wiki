@@ -3,6 +3,8 @@
 ### New Features
 * Beta distribution median
 * Exponential distribution median
+* Gamma distribution median
+* LogLogistic distribution median
 
 ### Improvements
 
