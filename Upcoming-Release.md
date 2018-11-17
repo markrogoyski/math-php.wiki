@@ -5,6 +5,7 @@
 * Exponential distribution median
 * Gamma distribution median
 * LogLogistic distribution median
+* Weibull distribution median, mode
 
 ### Improvements
 
