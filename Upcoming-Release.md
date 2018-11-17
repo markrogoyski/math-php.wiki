@@ -1,7 +1,7 @@
 ## Next Release - v0.47.0
 
 ### New Features
-* Beta distribution median
+* Beta distribution median, mode
 * Exponential distribution median
 * Gamma distribution median
 * LogLogistic distribution median
