@@ -2,7 +2,9 @@
 
 ### New Features
 * Beta distribution median, mode, variance
-* Exponential distribution median
+* Cauchy distribution variance
+* ChiSquared distribution mode, variance
+* Exponential distribution median, mode, variance
 * Gamma distribution median
 * LogLogistic distribution median
 * Weibull distribution median, mode
