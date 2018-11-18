@@ -8,6 +8,7 @@
 * F distribution mode, variance
 * Gamma distribution median, mode, variance
 * Laplace distribution mode, variance
+* Logistic distribution mode, vaiance
 * LogLogistic distribution median
 * Weibull distribution median, mode
 
