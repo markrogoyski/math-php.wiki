@@ -9,7 +9,7 @@
 * Gamma distribution median, mode, variance
 * Laplace distribution mode, variance
 * Logistic distribution mode, vaiance
-* LogLogistic distribution median
+* LogLogistic distribution median, mode, variance
 * Weibull distribution median, mode
 
 ### Improvements
