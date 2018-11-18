@@ -6,7 +6,7 @@
 * ChiSquared distribution mode, variance
 * Exponential distribution median, mode, variance
 * F distribution mode, variance
-* Gamma distribution median
+* Gamma distribution median, mode, variance
 * LogLogistic distribution median
 * Weibull distribution median, mode
 
