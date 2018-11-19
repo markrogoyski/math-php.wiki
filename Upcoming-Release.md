@@ -10,6 +10,7 @@
 * Laplace distribution mode, variance
 * Logistic distribution mode, vaiance
 * LogLogistic distribution median, mode, variance
+* LogNormal distribution mode, variance
 * Weibull distribution median, mode
 
 ### Improvements
