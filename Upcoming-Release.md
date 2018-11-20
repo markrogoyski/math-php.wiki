@@ -14,6 +14,7 @@
 * Normal distribution mode, variance
 * StandardNormal distribution mode, variance
 * StudentT distribution mode, variance
+* Uniform distribution median, mode, variance
 * Weibull distribution median, mode
 
 ### Improvements
