@@ -13,6 +13,7 @@
 * LogNormal distribution mode, variance
 * Normal distribution mode, variance
 * StandardNormal distribution mode, variance
+* StudentT distribution mode, variance
 * Weibull distribution median, mode
 
 ### Improvements
