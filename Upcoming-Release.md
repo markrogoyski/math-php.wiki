@@ -11,9 +11,11 @@
 * Logistic distribution mode, vaiance
 * LogLogistic distribution median, mode, variance
 * LogNormal distribution mode, variance
+* Normal distribution mode, variance
 * Weibull distribution median, mode
 
 ### Improvements
+* Normal distribution rand algorithm changed to Box–Muller transform
 
 ### Backwards Incompatible Changes
 
