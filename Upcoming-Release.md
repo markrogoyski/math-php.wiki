@@ -12,4 +12,5 @@
 - Binomial distribution PMF uses more numerically stable multiplication method
 
 ### Backwards Incompatible Changes
+- Multinomial distribution moved from Discrete to Multivariate namespace
 
