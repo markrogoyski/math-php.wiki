@@ -128,3 +128,47 @@ Learn more about [PHPDocBlock](https://phpdoc.org/docs/latest/getting-started/yo
 Document formulas, equations, and methods used to implement mathematical calculations and methods, etc. Document them in the method's PHPDocBlock. Use formal math notation with English explanations. Explain what each variable is.
 
 Provide links or formal citations for algorithms, equations, formulas, etc. This is a math library--there is nothing original here. Documentation of what formula or method is used allows the user to learn more about the math involved, and verify that methods do what they are supposed to do.
+
+# Unit Tests
+
+Unit tests should have three basic sections:
+* Given - Setup or initial conditions
+* When - The subject under test is executed
+* Then - The expected result of the subject under test is checked
+
+Furthermore, use a data provider to thoroughly test many kinds of inputs and outputs.
+
+```php
+/**
+ * @testCase     add
+ * @dataProvider dataProviderForAddition
+ * @param        float $a
+ * @param        float $b
+ * @param        float $expectedSum
+ */
+public function testAddition(float $a, float $b, float $expectedSum)
+{
+    // Given
+    $adder = new Adder();
+
+    // When
+    $sum = $adder->add($a, $b);
+
+    // Then
+    $this->assertEquals($expectedSum, $sum);
+}
+
+/**
+ * @return array [a, b, sum]
+ */
+public function dataProviderForAddition(): array
+{
+    return [
+        [0, 1, 1],
+        [1, 1, 2],
+        [4, 8, 12],
+        [55.4, 12.4, 67.8],
+        // .. more test cases
+    ];
+}
+```
