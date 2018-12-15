@@ -94,7 +94,7 @@ $sum = $x + $x2;
 
 Use type hinting for method parameters and return values. When type hinting a class, use the most generic interface or parent/abstract class if appropriate.
 
-If there is ambiguity if a number may be a float or an int, omit the type hint.
+If there is ambiguity if a number may be a float or an int, use float.
 
 # PHPDocBlock Method Documentation
 
