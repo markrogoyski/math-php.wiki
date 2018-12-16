@@ -8,6 +8,7 @@
 - Geometric distribution mean, median, mode and variance
 - Hypergeometric distribution mode and variance
 - NegativeBinomial (Pascal) distribution CDF, mean, mode and variance
+- Poisson distribution mean, median, mode and variance
 
 ### Improvements
 - Binomial distribution PMF uses more numerically stable multiplication method
