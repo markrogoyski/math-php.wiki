@@ -1,3 +1,12 @@
+## v0.49.0 - 2019-02-23
+
+### New Features
+- Matrix augmentAbove
+- Matrix augmentLeft
+
+### Improvements
+- Object matrix multiplication
+
 ## v0.48.0 - 2018-12-15
 
 ### New Features
