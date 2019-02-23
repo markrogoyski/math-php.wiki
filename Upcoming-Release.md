@@ -2,6 +2,7 @@
 
 ### New Features
 - Matrix augmentAbove
+- Matrix augmentLeft
 
 ### Improvements
 - Object matrix multiplication
