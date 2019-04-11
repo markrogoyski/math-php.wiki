@@ -8,6 +8,7 @@
 
 ### Improvements
 * Support methods for almost equal
+* Matrix getDiagonalElements works for non-square matrices
 
 ### Backwards Incompatible Changes
 
