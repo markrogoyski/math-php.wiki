@@ -90,9 +90,9 @@ $x2  = 5;
 $sum = $x + $x2;
 ```
 
-## Type hinting
+## Type declarations
 
-Use type hinting for method parameters and return values. When type hinting a class, use the most generic interface or parent/abstract class if appropriate.
+Use type declarations for method parameters and return values. When type hinting a class, use the most generic interface or parent/abstract class if appropriate.
 
 If there is ambiguity if a number may be a float or an int, use float.
 
@@ -140,7 +140,7 @@ Furthermore, use a data provider to thoroughly test many kinds of inputs and out
 
 ```php
 /**
- * @testCase     add
+ * @test         add
  * @dataProvider dataProviderForAddition
  * @param        float $a
  * @param        float $b
