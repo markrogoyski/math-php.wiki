@@ -3,6 +3,8 @@
 ### New Features
 * Matrix isOrthogonal
 * Matrix isEqual
+* Harmonic sequence
+* Hyperharmonic sequence
 
 ### Improvements
 * Support methods for almost equal
