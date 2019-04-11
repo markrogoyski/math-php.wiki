@@ -1,6 +1,6 @@
 # PSR Standards
 
-Math PHP follows the following PSR coding standards:
+MathPHP follows the following PSR coding standards:
 
  * PSR-1 - Basic coding standard (http://www.php-fig.org/psr/psr-1/)
  * PSR-2 - Coding style guide (http://www.php-fig.org/psr/psr-2/)
@@ -25,7 +25,7 @@ prefer: ```σ² = $∑⟮xᵢ − μ⟯² / $ν;```
 
 to: ```$variance = $sum_of_squared_deviations_x_against_mean / $degrees_of_freedom;```
 
-Math PHP is a modern PHP library and makes use of Unicode. There is no reason to limit variable names to the 26 English letters. Just make sure that all variables and equations are fully documented so the variable names are clear when they come up.
+MathPHP is a modern PHP library and makes use of Unicode. There is no reason to limit variable names to the 26 English letters. Just make sure that all variables and equations are fully documented so the variable names are clear when they come up.
 
 However, public user-facing names such as API method names and keys of arrays returned from methods should use standard English ASCII text names.
 
