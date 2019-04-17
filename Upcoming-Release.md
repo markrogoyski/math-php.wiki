@@ -5,6 +5,7 @@
 * Matrix isEqual
 * Harmonic sequence
 * Hyperharmonic sequence
+* Map\Single reciprocal
 
 ### Improvements
 * Support methods for almost equal
@@ -13,5 +14,6 @@
 * Use more efficient algorithm in Matrix isSkewSymmetric
 
 ### Backwards Incompatible Changes
+* Statistics methods throw exceptions instead of returning null on bad input
 
 
