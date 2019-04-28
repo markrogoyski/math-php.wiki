@@ -5,12 +5,15 @@
 * Matrix columnSums
 * Matrix rowMeans
 * Matrix columnMeans
+* MatrixFactory diagonal matrix creation method
+* MatrixFactory vandermonde matrix creation method
 
 ### Improvements
 * Set custom tolerances
 
 ### Backwards Incompatible Changes
 * Remove Matrix sampleMeans (use rowMeans or columnMeans instead)
+* MatrixFactory create method only works with 2d arrays. 1d arrays no longer work. (use diagonal and vandermonde factory methods instead)
 
 
 
