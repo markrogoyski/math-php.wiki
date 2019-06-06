@@ -5,6 +5,7 @@
 * Matrix columnSums
 * Matrix rowMeans
 * Matrix columnMeans
+* Matrix isNormal
 * MatrixFactory diagonal matrix creation method
 * MatrixFactory vandermonde matrix creation method
 
