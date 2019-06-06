@@ -9,7 +9,7 @@
 * MatrixFactory vandermonde matrix creation method
 
 ### Improvements
-* Set custom tolerances
+* Set custom Matrix tolerances
 
 ### Backwards Incompatible Changes
 * Remove Matrix sampleMeans (use rowMeans or columnMeans instead)
