@@ -1,3 +1,8 @@
+## v0.52.0 - 2019-07-11
+
+### New Features
+* Grubb's test for statistical outliers
+
 ## v0.51.0 - 2019-06-05
 
 ### New Features
