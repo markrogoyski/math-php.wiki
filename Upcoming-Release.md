@@ -1,6 +1,7 @@
 ## Next Release - v0.53.0
 
 ### New Features
+* Matrix QR decomposition using Householder reflections
 * MatrixFactory random matrix
 * MatrixFactory givens rotation matrix
 * Matrix isIdempotent
@@ -9,5 +10,8 @@
 * Arithmetic root (nᵗʰ root)
 
 ### Improvements
+* Internal improvements to Matrix
+* Matrix decompositions returned as objects
+* Matrix Cholesky decomposition provides L transpose
 
 ### Backwards Incompatible Changes
