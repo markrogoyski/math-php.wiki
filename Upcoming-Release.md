@@ -8,6 +8,7 @@
 * Matrix Eigenvalue power iteration
 * Matrix Eigenvalue jacobi method
 * Arithmetic root (nᵗʰ root)
+* Vector arithmetic multiply and divide
 
 ### Improvements
 * Internal improvements to Matrix
