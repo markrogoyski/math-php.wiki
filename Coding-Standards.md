@@ -6,7 +6,7 @@ MathPHP follows the following PSR coding standards:
  * PSR-4 - Autoloader (http://www.php-fig.org/psr/psr-4/)
  * PSR-12 - Extended Coding style guide (http://www.php-fig.org/psr/psr-12/)
 
-There are two exceptions to PSR-2 coding style:
+There are two exceptions to PSR-12 coding style:
 
  * Camel case method names is followed, but with the exception for mathematical function names that use Greek letters, such as γ and Γ. However, these are only acceptable for internal usage as they reduce visual complexity of large formulas. They are not acceptable for public API methods.
  * Line length limit of 80 characters is not enforced. We live in an age with HD wide screen monitors. It is OK to go beyond 80 characters, but keep it reasonable.
