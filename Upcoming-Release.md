@@ -2,6 +2,7 @@
 
 ### New Features
 * Matrix QR decomposition using Householder reflections
+* Matrix Householder transformation
 * MatrixFactory random matrix
 * MatrixFactory givens rotation matrix
 * Matrix isIdempotent
