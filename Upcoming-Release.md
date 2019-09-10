@@ -10,6 +10,7 @@
 * Matrix Eigenvalue jacobi method
 * Arithmetic root (nᵗʰ root)
 * Vector arithmetic multiply and divide
+* Vector Iterator interface
 
 ### Improvements
 * Internal improvements to Matrix
