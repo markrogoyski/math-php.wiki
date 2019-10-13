@@ -4,6 +4,7 @@
 - Matrix isNilpotent
 - Matrix isRectangularDiagonal
 - Matrix mapRows
+- MathPHP logo
 
 ### Improvements
 * MatrixFactory random matrix custom lower and upper bounds for random number
