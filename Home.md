@@ -12,4 +12,4 @@
 * [Coding standards](https://github.com/markrogoyski/math-php/wiki/Coding-Standards)
 
 ### Other Info
-* [MathPHP branding and logo](https://github.com/markrogoyski/math-php/wiki/Branding-and-Logo)
+* [Branding and logo](https://github.com/markrogoyski/math-php/wiki/Branding-and-Logo)
