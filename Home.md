@@ -1,4 +1,6 @@
-# Math PHP Wiki
+![MathPHP Logo](https://github.com/markrogoyski/math-php/blob/master/docs/image/MathPHPLogo.png?raw=true)
+
+# MathPHP Wiki
 
 ### For Users
 * [Release notes](https://github.com/markrogoyski/math-php/wiki/Release-Notes)
