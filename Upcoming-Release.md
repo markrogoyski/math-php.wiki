@@ -3,7 +3,7 @@
 ### New Features
 - Matrix isNilpotent
 - Matrix isRectangularDiagonal
-
+- Matrix mapRows
 
 ### Improvements
 * MatrixFactory random matrix custom lower and upper bounds for random number
