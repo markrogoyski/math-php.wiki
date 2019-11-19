@@ -1,3 +1,11 @@
+## v0.55.0 - 2019-11-19
+
+### New Features
+- Arbitrary length integers
+
+### Improvements
+- Factorial optimization
+
 ## v0.54.0 - 2019-10-12
 
 ### New Features
