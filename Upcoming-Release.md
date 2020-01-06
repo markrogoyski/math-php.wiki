@@ -5,9 +5,10 @@
   * getWholePart
   * getNumerator
   * getDenominator
-* Set Theory: N-ary Cartesian product 
+* Set Theory n-ary Cartesian product
 
 ### Improvements
 * Data direction control for Matrix meanDeviation and covarianceMatrix
+* Algebra factors performance improvement
 
 ### Backwards Incompatible Changes
