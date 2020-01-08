@@ -1,3 +1,16 @@
+## v0.57.0 - 2020-01-07
+
+### New Features
+* Number\Rational basic getters
+  * getWholePart
+  * getNumerator
+  * getDenominator
+* Set Theory n-ary Cartesian product
+
+### Improvements
+* Data direction control for Matrix meanDeviation and covarianceMatrix
+* Algebra factors performance improvement
+
 ## v0.56.0 - 2019-12-03
 
 ### New Features
