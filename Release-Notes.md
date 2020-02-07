@@ -1,3 +1,10 @@
+## v0.58.0 - 2020-02-06
+
+### Improvements
+* Changed default skewness algorithm to the more common sample skewness
+* skewness now takes an optional parameter to set the skewness type algorithm
+* Improvements to skewness algorithms
+
 ## v0.57.0 - 2020-01-07
 
 ### New Features
