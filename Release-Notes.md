@@ -1,3 +1,13 @@
+## v0.60.0 - 2020-02-27
+
+### New Features
+- Sample Data
+  - MtCars
+  - Iris
+  - ToothGrowth
+  - PlantGrowth
+  - UsArrests
+
 ## v0.59.0 - 2020-02-19
 
 ### New Features
