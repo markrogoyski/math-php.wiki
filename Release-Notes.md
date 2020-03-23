@@ -1,3 +1,8 @@
+## v0.61.0 - 2020-03-22
+
+### New Features
+* Multivariate Hypergeometric distribution
+
 ## v0.60.0 - 2020-02-27
 
 ### New Features
