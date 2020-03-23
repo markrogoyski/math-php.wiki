@@ -1,7 +1,6 @@
-## Next Release - v0.61.0
+## Next Release - v0.62.0
 
 ### New Features
-* Multivariate Hypergeometric distribution
 
 ### Improvements
 
