@@ -3,5 +3,6 @@
 ### New Features
 
 ### Improvements
+- Internal improvements
 
 ### Backwards Incompatible Changes
