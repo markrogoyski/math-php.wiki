@@ -1,8 +1,9 @@
-## Next Release - v0.62.0
+## Next Release - v1.0.0
+
+Initial 1.0 release!
 
 ### New Features
 
 ### Improvements
-- Internal improvements
 
 ### Backwards Incompatible Changes
