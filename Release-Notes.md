@@ -1,3 +1,8 @@
+## v0.62.0 - 2020-04-08
+
+### Improvements
+- Internal improvements
+
 ## v0.61.0 - 2020-03-22
 
 ### New Features
