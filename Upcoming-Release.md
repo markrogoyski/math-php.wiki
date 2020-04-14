@@ -1,6 +1,4 @@
-## Next Release - v1.0.0
-
-Initial 1.0 release!
+## Next Release - v1.1.0
 
 ### New Features
 
