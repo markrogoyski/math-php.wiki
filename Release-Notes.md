@@ -1,3 +1,7 @@
+## v1.0.0 - 2020-04-14
+
+Initial version 1.0.0 release!
+
 ## v0.62.0 - 2020-04-08
 
 ### Improvements
