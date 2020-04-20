@@ -1,9 +1,7 @@
-## Next Release - v1.1.0
+## Next Release - v1.2.0
 
 ### New Features
-- Arithmetic modulo
 
 ### Improvements
-- Improved matrix multiplication performance using cache-oblivious algorithm optimization
 
 ### Backwards Incompatible Changes
