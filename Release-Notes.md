@@ -1,3 +1,15 @@
+## v1.2.0 - 2020-07-24
+
+### New Features
+* Ranking
+  * Ordinal ranking
+  * Standard competition ranking
+  * Modified competition ranking
+  * Fractional ranking
+
+### Improvements
+* (Issue 380) Fixed Spearman's Rho calculation when there are rank ties
+
 ## v1.1.0 - 2020-04-19
 
 ### New Features
