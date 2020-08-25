@@ -3,8 +3,8 @@
 ### New Features
 * LinearAlgebra\Vector
   * Angle between two vectors
-  * L1 distance of two vectors
-  * L2 distance of two vectors
+  * L¹ distance of two vectors
+  * L² distance of two vectors
   * Minkowski distance of two vectors
 * Statistics\Distance
   * Minkowski distance
