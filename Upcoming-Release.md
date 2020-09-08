@@ -2,6 +2,7 @@
 
 ### New Features
 * Jensen-Shannon Distance
+* Canberra Distance
 
 ### Improvements
  * Divergence factored out of Distance into new Divergence class
