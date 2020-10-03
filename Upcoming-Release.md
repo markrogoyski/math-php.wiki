@@ -1,14 +1,15 @@
 ## Next Release - v1.4.0
 
 ### New Features
+* Multivariate Regular Grid Interpolation
 * Jensen-Shannon Distance
 * Canberra Distance
-* Multivariate Regular Grid Interpolation
 * Search Sorted
 * Search ArgMax
 * Search NanArgMax
 * Search ArgMin
 * Serach NanArgMin
+* Search NonZero
 
 ### Improvements
  * Divergence factored out of Distance into new Divergence class
