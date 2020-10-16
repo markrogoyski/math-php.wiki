@@ -2,6 +2,7 @@
 
 ### New Features
 * Special function regularized lower incomplete gamma
+* Cereal sample data set
 
 ### Improvements
 
