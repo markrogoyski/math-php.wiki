@@ -2,6 +2,8 @@
 
 ### New Features
 * Algebra linear equation of one variable
+* Rational number inverse
+* Rational number pow
 
 ### Improvements
 
