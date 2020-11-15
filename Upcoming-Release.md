@@ -6,6 +6,8 @@
 * Rational number pow
 
 ### Improvements
+* Improve combinations algorithm to be more efficient and more numerically stable
+* Internal Matrix class reorganization
 
 ### Backwards Incompatible Changes
 
