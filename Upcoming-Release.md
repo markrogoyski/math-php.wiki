@@ -1,13 +1,9 @@
-## Next Release - v1.7.0
+## Next Release - v1.8.0
 
 ### New Features
-* Algebra linear equation of one variable
-* Rational number inverse
-* Rational number pow
 
 ### Improvements
-* Improve combinations algorithm to be more efficient and more numerically stable
-* Internal Matrix class reorganization
+* Improve permutations algorithm to be more efficient and more numerically stable
 
 ### Backwards Incompatible Changes
 
