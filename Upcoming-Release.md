@@ -1,11 +1,10 @@
-## Next Release - v1.8.0
+## Next Release - v1.9.0
 
 ### New Features
 
 ### Improvements
-* Improve permutations algorithm to be more efficient and more numerically stable
-* Qualify PHP function names with root namespace
-* Move CI to Github Actions
+* Remove Travis CI (Moved CI to Github Actions in v1.8.0 release)
+* Rearrange non-code files
 
 ### Backwards Incompatible Changes
 
