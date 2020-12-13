@@ -4,8 +4,8 @@ Math PHP follows [Semantic Versioning 2.0.0](http://semver.org/).
 
 Math PHP is currently in development release mode: `v1.y.z`.
 
-* v1.*.*: Production version with active development
-* v0.*.*: Pre-release versions
+* v1.y.z: Production version with active development
+* v0.y.z: Pre-release versions
 
 ### Semantic Versioning Overview
 
