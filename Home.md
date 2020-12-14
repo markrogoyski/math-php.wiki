@@ -6,6 +6,7 @@
 * [Release notes](https://github.com/markrogoyski/math-php/wiki/Release-Notes)
 * [Upcoming release](https://github.com/markrogoyski/math-php/wiki/Upcoming-Release)
 * [Release versioning](https://github.com/markrogoyski/math-php/wiki/Release-Versioning)
+* [Migration between major versions](https://github.com/markrogoyski/math-php/wiki/Migration-Between-Major-Versions)
 
 ### For Contributors
 * [Contributing guide](https://github.com/markrogoyski/math-php/wiki/Contributing)
