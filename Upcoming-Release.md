@@ -3,6 +3,7 @@
 ### New Features
 
 ### Improvements
+* Bugfix (Issue 356): Fix Finance IRR NANs
 
 ### Backwards Incompatible Changes
 
