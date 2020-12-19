@@ -1,9 +1,8 @@
-## Next Release - v1.10.0
+## Next Release - v1.11.0
 
 ### New Features
 
 ### Improvements
-* Bugfix (Issue 356): Fix Finance IRR NANs
 
 ### Backwards Incompatible Changes
 
