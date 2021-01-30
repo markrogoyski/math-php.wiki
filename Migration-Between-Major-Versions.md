@@ -15,3 +15,6 @@
 * Methods renamed (backwards-incompatible change)
   * `MathPHP\Statistics\Distance::bhattacharyyaDistance` renamed to `MathPHP\Statistics\Distance::bhattacharyya`
   * `MathPHP\Statistics\Distance::hellingerDistance` renamed to `MathPHP\Statistics\Distance::hellinger`
+* Moved Functionality (backwards-incompatible change)
+  * `MathPHP\Functions\Polynomial moved to `MathPHP\Expression\Polynomial`
+  * `MathPHP\Functions\Piecewise moved to `MathPHP\Expression\Piecewise`
