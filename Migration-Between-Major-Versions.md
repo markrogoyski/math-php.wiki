@@ -11,6 +11,7 @@
       * Add `trace`
       * Add `scalarMultiply`
     * Add initial `ComplexMatrix`
+ * Sample data People
 * Deprecated code removed (backwards-incompatible change)
   * `MathPHP\Statistics\Distance::kullbackLeiblerDivergence` removed (Use `MathPHP\Statistics\Divergence::kullbackLeibler` instead)
   * `MathPHP\Statistics\Distance::jensenShannonDivergence` removed (Use `MathPHP\Statistics\Divergence::jensenShannon` instead)
@@ -37,3 +38,5 @@
     * Use case is various `ObjectMatrix` classes that implement `ObjectArithmetic`
   * `RowVector` removed. Use `MatrixFactory::createFromRowVector` instead
   * `ColumnVector` removed. Use `MatrixFactory::createFromColumnVector` instead
+* Bug fixes
+  * Issue 414 fixed
