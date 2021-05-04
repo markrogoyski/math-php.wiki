@@ -39,4 +39,5 @@
   * `RowVector` removed. Use `MatrixFactory::createFromRowVector` instead
   * `ColumnVector` removed. Use `MatrixFactory::createFromColumnVector` instead
 * Bug fixes
-  * Issue 414 fixed
+  * Issue 414 fixed - PCA/Eigenvalue convergence
+  * Issue 413 fixed - matrix solve with singular matrix using RREF
