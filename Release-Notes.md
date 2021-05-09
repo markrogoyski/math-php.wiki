@@ -1,3 +1,20 @@
+## v1.11.0 - 2021-05-09
+
+### Improvements
+* Bugfix (Issue 413): Matrix solve with singular matrix using RREF
+* Bugfix (Issue 414): PCA/Eigenvalue convergence
+
+## v1.10.0 - 2020-12-19
+
+### Improvements
+* Bugfix (Issue 356): Fix Finance IRR NANs
+
+## 1.9.0 - 2020-12-13
+
+### New Features
+* Vector min and max
+* Arithmetic isqrt (integer square root)
+
 ## v1.8.0 - 2020-12-12
 
 ### Improvements
