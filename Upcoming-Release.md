@@ -1,7 +1,6 @@
-## Next Release - v2.1.0
+## Next Release - v2.2.0
 
 ### New Features
-* Quaternion
 
 ### Improvements
 
