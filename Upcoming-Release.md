@@ -4,6 +4,7 @@
 * PLS (Partial Least Squares Regression)
 
 ### Improvements
+* Add custom `__debugInfo` to `NumericMatrix`
 
 ### Backwards Incompatible Changes
 
