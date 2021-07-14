@@ -2,7 +2,7 @@
 
 ### New Features
 * Complex Exponential (`exp`)
-* Complex Exponentiation (`powq)
+* Complex Exponentiation (`pow`)
 
 ### Improvements
 
