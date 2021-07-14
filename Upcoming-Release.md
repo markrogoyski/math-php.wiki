@@ -1,8 +1,6 @@
-## Next Release - v2.3.0
+## Next Release - v2.4.0
 
 ### New Features
-* Matrix SVD (Singular Value Decomposition)
-* Polynomial companion matrix
 
 ### Improvements
 
