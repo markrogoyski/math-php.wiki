@@ -8,7 +8,8 @@
 
 ### Improvements
 * Fixed Complex `polarForm` to compute the right values
-* Fixed `hyperharnomic` non-integer sequence. Previously was computing the wrong thing.
+* Fixed `hyperharnomic` non-integer sequence. Previously was computing the wrong thing
+* Fixed how `ArbitraryInterger` handles `pow` of negative exponents
 
 ### Backwards Incompatible Changes
 * Complex `polarForm` now returns an array rather than a Complex number, as the Complex return was incorrect
