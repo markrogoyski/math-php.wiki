@@ -1,4 +1,4 @@
-## Next Release - v2.7.0
+## Next Release - v2.8.0
 
 ### New Features
 
